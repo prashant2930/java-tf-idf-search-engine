@@ -1,0 +1,2 @@
+Java is a programming language.
+Java is object oriented.
